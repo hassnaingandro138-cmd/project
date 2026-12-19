@@ -1,0 +1,6 @@
+{
+  "name": "PIXELMIND AI",
+  "description": "3D AI Image-to-Prompt Generator powered by multimodal vision analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
